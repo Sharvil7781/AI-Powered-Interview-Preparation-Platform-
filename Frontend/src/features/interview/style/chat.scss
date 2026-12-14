@@ -1,0 +1,421 @@
+//```scss
+// ============================================================
+// Home Page — AI Interview Application
+// Production-ready responsive styling
+// ============================================================
+
+.home {
+  min-height: 100vh;
+  width: 100%;
+  padding: 3rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(99, 102, 241, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(168, 85, 247, 0.1),
+      transparent 30%
+    ),
+    #09090b;
+
+  color: #f4f4f5;
+  box-sizing: border-box;
+
+  // ----------------------------------------------------------
+  // Main Interview Form
+  // ----------------------------------------------------------
+
+  .interview-input-group {
+    width: min(1100px, 100%);
+    min-height: 600px;
+
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1.5rem;
+
+    padding: 1.5rem;
+
+    background: rgba(24, 24, 27, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+
+    box-shadow:
+      0 25px 70px rgba(0, 0, 0, 0.45),
+      0 0 0 1px rgba(255, 255, 255, 0.02);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    // --------------------------------------------------------
+    // LEFT SECTION
+    // --------------------------------------------------------
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+
+      textarea {
+        width: 100%;
+        height: 100%;
+        min-height: 520px;
+
+        resize: vertical;
+
+        padding: 1.5rem;
+
+        box-sizing: border-box;
+
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+
+        outline: none;
+
+        background: #111113;
+        color: #f4f4f5;
+
+        font-family: inherit;
+        font-size: 0.95rem;
+        line-height: 1.7;
+
+        transition:
+          border-color 0.2s ease,
+          box-shadow 0.2s ease,
+          background 0.2s ease;
+
+        &::placeholder {
+          color: #71717a;
+        }
+
+        &:hover {
+          border-color: rgba(255, 255, 255, 0.14);
+        }
+
+        &:focus {
+          border-color: #6366f1;
+
+          background: #131316;
+
+          box-shadow:
+            0 0 0 3px rgba(99, 102, 241, 0.12),
+            0 0 30px rgba(99, 102, 241, 0.05);
+        }
+      }
+    }
+
+    // --------------------------------------------------------
+    // RIGHT SECTION
+    // --------------------------------------------------------
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+
+      min-width: 0;
+
+      .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+
+        label {
+          font-size: 0.85rem;
+          font-weight: 600;
+          color: #d4d4d8;
+          letter-spacing: 0.01em;
+        }
+
+        // ----------------------------------------------------
+        // Resume Upload
+        // ----------------------------------------------------
+
+        .file-label {
+          min-height: 150px;
+
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          padding: 1.5rem;
+
+          border: 1px dashed #3f3f46;
+          border-radius: 16px;
+
+          background: #111113;
+
+          color: #a1a1aa;
+
+          font-size: 0.9rem;
+          font-weight: 500;
+
+          cursor: pointer;
+
+          transition:
+            border-color 0.2s ease,
+            background 0.2s ease,
+            color 0.2s ease,
+            transform 0.2s ease;
+
+          &:hover {
+            border-color: #6366f1;
+            background: rgba(99, 102, 241, 0.06);
+            color: #c7d2fe;
+          }
+
+          &:active {
+            transform: scale(0.99);
+          }
+
+          // Upload icon
+          &::before {
+            content: "↑";
+
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            margin-right: 0.75rem;
+
+            border-radius: 12px;
+
+            background: rgba(99, 102, 241, 0.12);
+
+            color: #818cf8;
+
+            font-size: 1.25rem;
+            font-weight: 700;
+          }
+        }
+      }
+
+      // ------------------------------------------------------
+      // Self Description
+      // ------------------------------------------------------
+
+      .input-group:nth-child(2) {
+        flex: 1;
+
+        textarea {
+          flex: 1;
+
+          width: 100%;
+          min-height: 200px;
+
+          resize: vertical;
+
+          padding: 1.25rem;
+
+          box-sizing: border-box;
+
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          border-radius: 16px;
+
+          outline: none;
+
+          background: #111113;
+          color: #f4f4f5;
+
+          font-family: inherit;
+          font-size: 0.95rem;
+          line-height: 1.7;
+
+          transition:
+            border-color 0.2s ease,
+            box-shadow 0.2s ease,
+            background 0.2s ease;
+
+          &::placeholder {
+            color: #71717a;
+          }
+
+          &:hover {
+            border-color: rgba(255, 255, 255, 0.14);
+          }
+
+          &:focus {
+            border-color: #6366f1;
+
+            background: #131316;
+
+            box-shadow:
+              0 0 0 3px rgba(99, 102, 241, 0.12),
+              0 0 30px rgba(99, 102, 241, 0.05);
+          }
+        }
+      }
+
+      // ------------------------------------------------------
+      // Generate Button
+      // ------------------------------------------------------
+
+      .generate-btn {
+        width: 100%;
+
+        min-height: 54px;
+
+        padding: 0.9rem 1.25rem;
+
+        border: none;
+        border-radius: 14px;
+
+        outline: none;
+
+        background: linear-gradient(
+          135deg,
+          #6366f1,
+          #8b5cf6
+        );
+
+        color: white;
+
+        font-family: inherit;
+        font-size: 0.95rem;
+        font-weight: 700;
+
+        letter-spacing: 0.01em;
+
+        cursor: pointer;
+
+        box-shadow:
+          0 10px 25px rgba(99, 102, 241, 0.2);
+
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease,
+          filter 0.2s ease;
+
+        &:hover {
+          transform: translateY(-2px);
+
+          filter: brightness(1.08);
+
+          box-shadow:
+            0 14px 30px rgba(99, 102, 241, 0.3);
+        }
+
+        &:active {
+          transform: translateY(0);
+
+          box-shadow:
+            0 7px 18px rgba(99, 102, 241, 0.2);
+        }
+
+        &:focus-visible {
+          box-shadow:
+            0 0 0 3px rgba(99, 102, 241, 0.25),
+            0 10px 25px rgba(99, 102, 241, 0.2);
+        }
+      }
+    }
+  }
+}
+
+// ============================================================
+// Tablet
+// ============================================================
+
+@media (max-width: 900px) {
+  .home {
+    padding: 2rem 1rem;
+
+    .interview-input-group {
+      grid-template-columns: 1fr;
+
+      .left {
+        textarea {
+          min-height: 320px;
+        }
+      }
+
+      .right {
+        .input-group:nth-child(2) {
+          textarea {
+            min-height: 180px;
+          }
+        }
+      }
+    }
+  }
+}
+
+// ============================================================
+// Mobile
+// ============================================================
+
+@media (max-width: 600px) {
+  .home {
+    padding: 1rem 0.75rem;
+
+    .interview-input-group {
+      padding: 0.85rem;
+
+      gap: 1rem;
+
+      border-radius: 18px;
+
+      .left {
+        textarea {
+          min-height: 280px;
+
+          padding: 1rem;
+
+          border-radius: 14px;
+
+          font-size: 0.9rem;
+        }
+      }
+
+      .right {
+        gap: 1rem;
+
+        .input-group {
+          label {
+            font-size: 0.8rem;
+          }
+
+          .file-label {
+            min-height: 120px;
+
+            padding: 1rem;
+
+            border-radius: 14px;
+
+            font-size: 0.85rem;
+          }
+        }
+
+        .input-group:nth-child(2) {
+          textarea {
+            min-height: 160px;
+
+            padding: 1rem;
+
+            border-radius: 14px;
+
+            font-size: 0.9rem;
+          }
+        }
+
+        .generate-btn {
+          min-height: 50px;
+
+          border-radius: 12px;
+
+          font-size: 0.9rem;
+        }
+      }
+    }
+  }
+}
+//```

@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables (SECRETS — never commit)
+backend/.env
+.env
+.env.local
+.env.*.local
+
+# Build output
+Frontend/dist/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Editor folders
+.vscode/
+.idea/
+.DS_Store
