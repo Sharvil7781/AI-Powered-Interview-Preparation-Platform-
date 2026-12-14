@@ -19,7 +19,8 @@ async function generateInterviewReportController  (req, res) {
         resume: resumeContent.text,
         selfDescription,
         jobDescription,
-        ...interviewReportByAi
+        ...interviewReportByAi,
+        title: interviewReportByAi.title || "Job Interview Preparation Report"
     })
 
      res.status(201).json({
